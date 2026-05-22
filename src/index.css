@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  /* Core Blue Family (10 swatches from dark to light) */
+  --color-pallet-blue-100: #1a6f91;
+  --color-pallet-blue-90: #317e9d;
+  --color-pallet-blue-80: #488da9;
+  --color-pallet-blue-70: #5f9cb5;
+  --color-pallet-blue-60: #76abc1;
+  --color-pallet-blue-50: #8dbacd;
+  --color-pallet-blue-40: #a3c9d9;
+  --color-pallet-blue-30: #bad8e5;
+  --color-pallet-blue-20: #d1e7f1;
+  --color-pallet-blue-10: #e8f5fb;
+
+  /* Neutral Gray Family */
+  --color-pallet-gray-100: #161616;
+  --color-pallet-gray-90: #262626;
+  --color-pallet-gray-80: #393939;
+  --color-pallet-gray-70: #525252;
+  --color-pallet-gray-60: #6f6f6f;
+  --color-pallet-gray-50: #8d8d8d;
+  --color-pallet-gray-40: #a8a8a8;
+  --color-pallet-gray-30: #c6c6c6;
+  --color-pallet-gray-20: #e0e0e0;
+  --color-pallet-gray-10: #f4f4f4;
+
+  /* Support / Semantic Colors */
+  --color-pallet-red: #da1e28;
+  --color-pallet-orange: #ff832b;
+  --color-pallet-yellow: #f1c21b;
+  --color-pallet-green: #24a148;
+}
